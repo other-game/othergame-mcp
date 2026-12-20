@@ -1,4 +1,4 @@
-# OtherGame Remote MCP
+# OtherGame MCP
 
 [English](README.en.md) · [接入和授权管理](https://www.othergame.cn/remote-mcp) · [客户端配置](clients.md) · [试玩与操作](showcase/README.md)
 
