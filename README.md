@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [接入和授权管理](https://www.othergame.cn/remote-mcp) · [客户端配置](clients.md) · [试玩与操作](showcase/README.md)
 
-用你常用的 AI 客户端在浏览器里做游戏。OtherGame（星途异界）的 Remote MCP 能把改动送到已打开的 Studio 项目，再把编译诊断和实机画面传回客户端。无需安装桌面桥接软件。
+用你常用的 AI 客户端在浏览器里做游戏。OtherGame MCP 能把改动送到已打开的 Studio 项目，再把编译诊断和实机画面传回客户端。无需安装桌面桥接软件。
 
 | [零重力竞速](https://www.othergame.cn/games/game_f5a64f9857030b310c7fb430f9387d41?play=1) | [连杆解密旋转](https://www.othergame.cn/games/game_63fee74ea57a0dd143fa6159e81d48a4?play=1) | [DB12 · 光影与疾速](https://www.othergame.cn/games/game_e757a26839a59e68e70663c188fed210?play=1) |
 |---|---|---|
